@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #592c81;
+    padding: 0px 20px;
+    gap: 20px;;
+}
+
+.children {
+    background-color: unset;
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 948px;
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    color:#51227b;
+}
+
+h3 {
+    color:#592c81;
+}
+
+hr {
+    width: 100%;
+    border: 1px solid #e7bb5a;
+}
+
+.section1 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.section2,.section4 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.section3 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.section5 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.section6 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.section7 {
+    width: 100%;
+    max-width: 950px;
+    background-color: gainsboro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px;
+    gap: 40px;
+}
+
+.containerSection1 {
+    display: flex;
+    gap: 20px;
+}
+.containerSection2 {
+    display: flex;
+    gap:20px;
+}
+.containerSection3 {
+    display:flex;
+    gap: 20px;
+}
+.containerSection5 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;    
+    gap:50px;
+}
+.containerSection6 {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.containerSection7 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.containerSection1 div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+.containerSection2 div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+.containerSection3 div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.section2 h2 {
+    align-self: flex-start;
+} 
+.section4 h2 {
+    align-self: flex-start;
+}  
+.section2 button {
+    width: 180px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: #2176ad;
+    color: #ffffff;
+}
+.section3 button {
+    align-self: center;
+    width: 180px;
+    height: 40px;
+    border-radius: 5px; 
+    border: none;
+    background-color: #2176ad;
+    color: #ffffff;
+}
+.section4 button {
+    width: 180px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: #2176ad;
+    color: #ffffff;
+}
+.section6 h2 {
+    align-self: flex-start;
+}
